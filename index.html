@@ -4,7 +4,8 @@
       <meta charset="UTF-8" />
       <meta http-equiv="X-UA-Compatible" content="IE=edge" />
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Samaranjan Portfolio</title>
+      <title>Samaranjan Manjhi | C/C++ Systems &amp; Security Engineer</title>
+      <meta name="description" content="Portfolio of Samaranjan Manjhi, a C/C++ systems and cybersecurity software engineer working with Linux, Windows, macOS, DPDK, eBPF and Qt." />
       <!--
          - favicon
          -->
@@ -13,6 +14,7 @@
          - custom css link
          -->
       <link rel="stylesheet" href="./assets/css/style.css" />
+      <link rel="stylesheet" href="./assets/css/accordion-addon.css" />
       <!--
          - google font link
          -->
@@ -35,7 +37,7 @@
                </figure>
                <div class="info-content">
                   <h1 class="name" title="Samaranjan Manjhi">Samaranjan Manjhi</h1>
-                  <p class="title">Software Developer</p>
+                  <p class="title">Systems &amp; Security Engineer</p>
                </div>
                <button class="info_more-btn" data-sidebar-btn>
                   <span>Show Contacts</span>
@@ -50,7 +52,7 @@
                     <div class="resume-icon">
                          <ion-icon name="download-outline"></ion-icon>
                     </div>
-                    <div class="resume-text">Resume</div>
+                    <div class="resume-text">Download Resume</div>
                     </a>
                </li>
                   <li class="contact-item">
@@ -59,7 +61,7 @@
                      </div>
                      <div class="contact-info">
                         <p class="contact-title">Email</p>
-                        <a href="mailto:" class="contact-link">samaranjanedu01@gmail.com</a>
+                        <a href="mailto:samaranjanedu01@gmail.com" class="contact-link">samaranjanedu01@gmail.com</a>
                      </div>
                   </li>
                   <li class="contact-item">
@@ -68,7 +70,7 @@
                      </div>
                      <div class="contact-info">
                         <p class="contact-title">Phone</p>
-                        <a href="tel:" class="contact-link">+91 9082650120</a>
+                        <a href="tel:+919082650120" class="contact-link">+91 9082650120</a>
                      </div>
                   </li>
                   <li class="contact-item">
@@ -137,10 +139,10 @@
                </header>
                <section class="about-text">
                   <p>
-                         I am a passionate software developer from Maharashtra, India, specializing in elegant solutions for macOS and Linux using Qt. With a strong background in both development and UI/UX design, I transform complex challenges into visually appealing applications that seamlessly integrate functionality and user-friendliness.
+                         I am a C/C++ systems and cybersecurity software engineer from Mumbai, India, with about three years of experience building endpoint security tools, kernel-level monitors and desktop applications for Linux, macOS and Windows. I enjoy performance-conscious, systems-level design and writing clean, maintainable code.
                   </p>
                   <p>
-                         My experience includes collaborating with renowned brands to create captivating software designs. Each project reflects my commitment to detail and creativity, ensuring that your vision comes to life with a touch of magic. Let’s work together to inspire and delight users!
+                         My work spans Qt desktop applications, Linux kernel modules, eBPF, fanotify and PAM modules, Apple's Endpoint Security Framework, and high-performance packet processing with DPDK on Linux, which I develop from a Windows and VS Code setup. I currently work as a Software Engineer at Opcito in Pune, and I keep growing my skills in Rust, data structures and algorithms.
                   </p>
                </section>
                <!--
@@ -149,39 +151,49 @@
                <section class="service">
                   <h3 class="h3 service-title">What i'm doing</h3>
                   <ul class="service-list">
-                     <li class="service-item">
-                        <div class="service-icon-box">
-                           <img src="./assets/images/icon-design.svg" alt="design icon" width="40" />
-                        </div>
-                        <div class="service-content-box">
-                           <h4 class="h4 service-item-title">Pattern Designing</h4>
-                           <p class="service-item-text">
-                              Delivering innovative design patterns and user interfaces that enhance functionality and user experience, developed with best practices in mind.
-                           </p>
-                        </div>
-                     </li>
-                     <li class="service-item">
-                        <div class="service-icon-box">
-                           <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40" />
-                        </div>
-                        <div class="service-content-box">
-                           <h4 class="h4 service-item-title">Software Development</h4>
-                           <p class="service-item-text">
-                              Delivering high-quality software development services tailored for macOS and Linux, ensuring robust and scalable applications.
-                           </p>
-                        </div>
-                     </li>
                     <li class="service-item">
                          <div class="service-icon-box icon-center">
-                         <!-- Replacing SVG image with Ionicon -->
                               <ion-icon name="desktop-sharp" class="gold-icon"></ion-icon>
                          </div>
                          <div class="service-content-box">
                               <h4 class="h4 service-item-title">Desktop Applications</h4>
                               <p class="service-item-text">
-                                   Professional development of versatile software applications for macOS and Linux, crafted to meet your specific needs and enhance user experience.
+                                   Professional development of versatile software applications for Windows, macOS and Linux, crafted to meet your specific needs and enhance user experience.
                               </p>
                          </div>
+                    </li>
+                    <li class="service-item">
+                        <div class="service-icon-box">
+                           <img src="./assets/images/icon-dev.svg" alt="Software development icon" width="40" />
+                        </div>
+                        <div class="service-content-box">
+                           <h4 class="h4 service-item-title">Software Development</h4>
+                           <p class="service-item-text">
+                              Delivering high-quality software development services tailored for Windows, macOS and Linux, ensuring robust and scalable applications.
+                           </p>
+                        </div>
+                    </li>
+                    <li class="service-item">
+                         <div class="service-icon-box icon-center">
+                              <svg class="gold-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="40" height="40" aria-hidden="true" focusable="false"><path d="M256 48L96 112v128c0 108 68 190 160 224 92-34 160-116 160-224V112L256 48z" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/><path d="M176 256l60 60 100-110" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                         </div>
+                         <div class="service-content-box">
+                              <h4 class="h4 service-item-title">Endpoint &amp; Kernel Security</h4>
+                              <p class="service-item-text">
+                                   Building endpoint and kernel-level security tooling, from file integrity monitoring and data loss prevention to eBPF-based scanning, with performance-focused, systems-level design.
+                              </p>
+                         </div>
+                    </li>
+                    <li class="service-item">
+                        <div class="service-icon-box">
+                           <img src="./assets/images/icon-design.svg" alt="UI design icon" width="40" />
+                        </div>
+                        <div class="service-content-box">
+                           <h4 class="h4 service-item-title">UI Design with Qt</h4>
+                           <p class="service-item-text">
+                              Designing clean, responsive desktop interfaces with Qt, focused on usability and a smooth user experience across Windows, macOS and Linux.
+                           </p>
+                        </div>
                     </li>
                   </ul>
                </section>
@@ -215,206 +227,19 @@
                <header>
                   <h2 class="h2 article-title">Qualification</h2>
                </header>
-               <section class="timeline">
-                  <div class="title-wrapper">
-                     <div class="icon-box">
-                        <ion-icon name="book-outline"></ion-icon>
-                     </div>
-                     <h3 class="h3">Education</h3>
-                  </div>
-                  <ol class="timeline-list">
-                     <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">Shree L. R. Tiwari College Of Engineering</h4>
-                        <span>2019 — 2023</span>
-                        <p class="timeline-text">
-                           Completed a Bachelor of Engineering (BE) in Computer Engineering, gaining expertise in software development, algorithms, and data structures, while working on various projects that enhance my programming
-                           skills and practical application of engineering principles.
-                        </p>
-                     </li>
-                     <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">Thakur College of Science & Commerece</h4>
-                        <span>2017 — 2019</span>
-                        <p class="timeline-text">
-                           Developed a foundational understanding of computer science principles and programming languages, including basic coding skills in languages such as C and C++, along with exposure to software development
-                           practices.
-                        </p>
-                     </li>
-                     <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">Thakur Shyamnarayan Highschool</h4>
-                        <span>2012 — 2017</span>
-                        <p class="timeline-text">
-                           I demonstrated strong leadership and discipline by representing the student body and effectively organizing various school events.
-                        </p>
-                     </li>
-                  </ol>
-               </section>
+               <section class="timeline accordion" id="education-section"></section>
                <!--
-               - #EXPERIENCE
+               - #EXPERIENCE (company -> projects, built from assets/js/portfolio-data.js)
                -->
-               <section class="timeline">
-                  <div class="title-wrapper">
-                     <div class="icon-box">
-                        <ion-icon name="book-outline"></ion-icon>
-                     </div>
-                     <h3 class="h3">Professional Experience</h3>
-                  </div>
-                  <ol class="timeline-list">
-                     <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">Programmer</h4>
-                        <span>August 2024 — Present</span>
-                        <p class="timeline-text">
-                           Currently working as a Software Developer, utilizing C and C++ with Qt for application development on both Linux and macOS, leveraging Xcode on macOS for IDE support, and gaining experience in kernel
-                           programming to enhance system-level software performance.
-                        </p>
-                     </li>
-                     <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">Trainee Programmer</h4>
-                        <span>August 2023 — August 2024</span>
-                        <p class="timeline-text">
-                           Working as a Programmer, specializing in C and C++, developing software applications and enhancing algorithms, while gaining practical experience in problem-solving and code optimization.
-                        </p>
-                     </li>
-                  </ol>
-               </section>
-               
-               <section class="timeline">
-                  <div class="title-wrapper">
-                     <div class="icon-box">
-                        <ion-icon name="book-outline"></ion-icon>
-                     </div>
-                     <h3 class="h3">Key Projects</h3>
-                  </div>
-                  <ol class="timeline-list">
-                    <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">Printer Control & Content Filter</h4>
-                        <span>Oct 2025 – Jan 2026</span>
-                        <p class="timeline-text">
-                              Developed macOS printer control system enforcing application-based whitelisting/blacklisting and content scanning
-for sensitive data during print operations, blocking unauthorized prints based on process and content check status, with comprehensive logging using Endpoint Security framework and libcups.
-                         </p>
-                     </li>
-                    <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">ProcMon - Process Monitoring Tool</h4>
-                        <span>July 2025 - Sept 2025</span>
-                        <p class="timeline-text">
-                              Built lightweight macOS process monitoring solution capturing new executions (scp, rsync, vim) with command-line arguments and process hierarchies using native system calls, eliminating dependencies on Endpoint Security framework.
-                         </p>
-                     </li>
-                     <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">File Integrity Monitoring System</h4>
-                        <span>June 2025 - Aug 2025</span>
-                        <p class="timeline-text">
-                              Created macOS FIM system processing configuration-based watch lists, maintaining metadata (permissions, MD5,
-size, timestamps) in SQLite, continuously detecting real-time modifications with alerting and audit logging.
-                         </p>
-                     </li>
-                     <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">cBackup - Cloud Backup & Monitoring Tool</h4>
-                        <span>Feb 2025 - May 2025</span>
-                        <p class="timeline-text">
-                              Architected cross-platform backup solution for macOS/Linux monitoring file transfers (USB, scp, rsync, curl,
-email), automatically creating local backups and synchronizing across cloud services with 10-minute intervals to
-prevent data loss.
-                         </p>
-                     </li>
-                     <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">Content Scanner</h4>
-                        <span>Sept 2024 - Dec 2024</span>
-                        <p class="timeline-text">
-                              Developed data scanning solution detecting confidential information (PAN, emails) across 12+ file formats (PDF,
-images, XML, DOCX, archives) using regex patterns, available as shared library and CLI tool.
-                        </p>
-                     </li>
-                     <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">System Call Interception Module</h4>
-                        <span>Mar 2024 - Aug 2024</span>
-                        <p class="timeline-text">
-                              Developed Linux kernel module implementing system call interception with custom hooks for monitoring file
-operations by extension (creation, renaming, moving), enhancing security against ransomware attacks.
-                        </p>
-                     </li>
-                     <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">Vulnerability Checker Application</h4>
-                        <span>Oct 2023 - Jan 2024</span>
-                        <p class="timeline-text">
-                              Built vulnerability assessment application integrating Qt frontend with C++ backend, utilizing cURL for automated
-ZIP downloads, XML parsing, and SQLite for efficient vulnerability data storage and scanning workflows.
-                        </p>
-                     </li>
-
-                  </ol>
-               </section>
+               <section class="timeline accordion" id="experience-section"></section>
+               <!--
+               - #KEY PROJECTS
+               -->
+               <section class="timeline accordion" id="projects-section"></section>
                <!--
                - #SKILLS
                -->
-               <section class="skill">
-                  <h3 class="h3 skills-title">Technical Skills</h3>
-                  <ul class="skills-list content-card">
-                     <li class="skills-item">
-                        <div class="title-wrapper">
-                           <h5 class="h5">C/C++</h5>
-                           <data value="80">80%</data>
-                        </div>
-                        <div class="skill-progress-bg">
-                           <div class="skill-progress-fill" style="width: 80%;"></div>
-                        </div>
-                     </li>
-                     <li class="skills-item">
-                        <div class="title-wrapper">
-                           <h5 class="h5">Unix System (Linux/macOS)</h5>
-                           <data value="70">70%</data>
-                        </div>
-                        <div class="skill-progress-bg">
-                           <div class="skill-progress-fill" style="width: 70%;"></div>
-                        </div>
-                     </li>
-                     <li class="skills-item">
-                        <div class="title-wrapper">
-                           <h5 class="h5">Qt</h5>
-                           <data value="70">70%</data>
-                        </div>
-                        <div class="skill-progress-bg">
-                           <div class="skill-progress-fill" style="width: 70%;"></div>
-                        </div>
-                     </li>
-                    <li class="skills-item">
-                        <div class="title-wrapper">
-                           <h5 class="h5">Xcode</h5>
-                           <data value="60">60%</data>
-                        </div>
-                        <div class="skill-progress-bg">
-                           <div class="skill-progress-fill" style="width: 60%;"></div>
-                        </div>
-                     </li>
-                     <li class="skills-item">
-                        <div class="title-wrapper">
-                           <h5 class="h5">DSA</h5>
-                           <data value="75">75%</data>
-                        </div>
-                        <div class="skill-progress-bg">
-                           <div class="skill-progress-fill" style="width: 75%;"></div>
-                        </div>
-                     </li>
-                     <li class="skills-item">
-                        <div class="title-wrapper">
-                           <h5 class="h5">Bash Script</h5>
-                           <data value="50">50%</data>
-                        </div>
-                        <div class="skill-progress-bg">
-                           <div class="skill-progress-fill" style="width: 50%;"></div>
-                        </div>
-                     </li>
-                     <li class="skills-item">
-                        <div class="title-wrapper">
-                           <h5 class="h5">Git</h5>
-                           <data value="50">50%</data>
-                        </div>
-                        <div class="skill-progress-bg">
-                           <div class="skill-progress-fill" style="width: 50%;"></div>
-                        </div>
-                     </li>
-                  </ul>
-               </section>
+               <section class="skill" id="skills-section"></section>
             </article>
             <!--
                - #PORTFOLIO
@@ -787,6 +612,8 @@ document.getElementById('contactForm').addEventListener('submit', function(e) {
       <!--
          - custom js link
          -->
+      <script src="./assets/js/portfolio-data.js"></script>
+      <script src="./assets/js/portfolio-accordion.js"></script>
       <script src="./assets/js/script.js"></script>
       <!--
          - ionicon link
