@@ -40,21 +40,21 @@ const PORTFOLIO = {
   companies: [
     {
       id: "opcito",
-      name: "Opcito",
+      name: "Opcito Technology",
       period: "Nov 2026 — Present",
       location: "Pune",
       roles: [
         {
           title: "Software Engineer",
           period: "12 Nov 2026 — Present",
-          description: "Working as a Software Engineer in Pune on a DPDK-based project on Linux, writing functions on Windows in VS Code and integrating them into the Linux DPDK codebase."
+          description: "Working as a Software Engineer in Pune on a DPDK-based project on Linux, modifying, upgrading and integrating them into the Linux DPDK codebase."
         }
       ],
       projects: [
         {
           title: "DPDK-Based Networking Project (Linux)",
           period: "Nov 2026 — Present",
-          description: "Working on a DPDK-based project on Linux: developing functions on Windows with VS Code, then integrating them into the Linux DPDK code."
+          description: "Working on a DPDK-based project on Linux: modifying and upgrading, then integrating them into the Linux DPDK code."
         }
       ]
     },
