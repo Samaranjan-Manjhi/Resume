@@ -5,7 +5,7 @@ from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, HRFlowable,
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.enums import TA_LEFT, TA_CENTER, TA_RIGHT, TA_JUSTIFY
 
-OUTPUT = "assets/resume/Samaranjan_Manjhi_CPP_System_Developer.pdf"
+OUTPUT = "assets/resume/Samaranjan_Manjhi_CPP_Software_Engineer.pdf"
 
 LM = 0.40 * inch
 RM = 0.40 * inch
@@ -84,7 +84,7 @@ story = []
 
 # Header Block
 story.append(Paragraph("Samaranjan Manjhi", sName))
-story.append(Paragraph("C/C++ Systems &amp; Cyber Security Software Developer", sTitle))
+story.append(Paragraph("C++ Software Engineer", sTitle))
 story.append(Paragraph(
     "+91 9082650120 | <a href='mailto:samaranjanedu01@gmail.com'>samaranjanedu01@gmail.com</a> "
     "| <a href='https://linkedin.com/in/samaranjan-manjhi'>LinkedIn</a> "
@@ -98,12 +98,12 @@ story.append(Paragraph(
     "endpoint security tools, kernel monitors, binary integrity frameworks, and Data Loss Prevention (DLP) systems for "
     "<b>Linux, macOS and Windows</b>. Deep expertise in Endpoint Security Framework (ESF), eBPF, "
     "execution gating, system call hooking, Qt GUI development, and cross-platform C++ architecture; currently working on "
-    "high-performance networking with <b>DPDK</b> on Windows. "
+    "high-performance packet processing with <b>DPDK</b> on Linux. "
     "Delivered <b>10+ enterprise security modules</b> deployed globally across macOS and Linux endpoints for enterprise antivirus suites.", sSum))
 
 # Technical Skills
 story += section("Technical Skills")
-story.append(skill_line("Languages",  "C, C++, Bash Scripting, Relational SQL"))
+story.append(skill_line("Languages",  "C, C++, Bash Scripting, SQL"))
 story.append(skill_line("Platforms",  "Linux, Windows, macOS, DPDK (packet processing), Qt, Boost"))
 story.append(skill_line("Security",   "Endpoint Security Framework (ESF), eBPF, fanotify, PAM, System Audit, Sodium and OpenSSL Cryptography Libraries"))
 story.append(skill_line("Tools",      "VS Code, Xcode, Git, CMake, Make, GDB, Valgrind, KDB/KGDB, SQLite"))
@@ -113,12 +113,12 @@ story.append(Spacer(1, 1.5))
 # Professional Experience
 story += section("Professional Experience")
 story += job_header(
-    "<b>Software Engineer</b>  <font color='black' size='7.8'>|  Opcito &mdash; Pune</font>",
+    "<b>Software Engineer</b>  <font color='black' size='7.8'>|  Opcito Technology &mdash; Pune</font>",
     "Nov 2026 – Present")
-story.append(bullet("Working on a <b>DPDK-based networking project on Windows OS</b>, developing and debugging in VS Code."))
+story.append(bullet("Working on a <b>DPDK-based project on Linux</b>, developing functions and integrating them into the Linux DPDK codebase."))
 story.append(Spacer(1, 1.5))
 story += job_header(
-    "<b>Systems &amp; Security Software Engineer</b>  <font color='black' size='7.8'>|  eScan (MicroWorld Software Services Pvt. Ltd.) &mdash; Mumbai</font>",
+    "<b>Programmer</b>  <font color='black' size='7.8'>|  eScan (MicroWorld Software Services Pvt. Ltd.) &mdash; Mumbai</font>",
     "Aug 2023 – Nov 2026")
 story.append(bullet("Designed and delivered <b>10+ production security modules</b> spanning kernel monitors, DLP engines, binary integrity systems, firewall rule generators, and cloud backup agents — deployed globally across enterprise Linux and macOS systems running security products."))
 story.append(bullet("Constructed high-performance cross-platform security daemons in C/C++, integrating Linux kernel modules, macOS ESF event loops, and POSIX Unix domain socket IPC to reduce system memory overhead by 25% and improve event detection throughput by 40%."))
@@ -129,6 +129,11 @@ story.append(Spacer(1, 1.5))
 # Key Projects
 story += section("Key Projects")
 
+story += proj_header("Two-Factor Authentication for SSH", "C/C++, PAM Module, TOTP Cryptography, Qt Framework, macOS", "Jul 2026 – Aug 2026")
+story.append(bullet("Extended the PAM authentication stack with a custom TOTP verification module, layering a second authentication factor onto SSH login while preserving compatibility with existing PAM configuration and login flows."))
+story.append(bullet("Built and integrated a Qt-based 2FA enrollment and management widget directly into the production macOS security console GUI, allowing administrators to enable, configure, and audit 2FA policy per endpoint."))
+story.append(bullet("Implemented secret provisioning and QR-code based device enrollment, coordinating configuration state between the PAM module and GUI layer without requiring a service restart."))
+
 story += proj_header("Real-Time Virus Scanning — eBPF", "C/C++, eBPF, Kernel Tracing, AV Engine Integration", "Mar 2026 – Jun 2026")
 story.append(bullet("Built a real-time on-access antivirus scanning daemon using eBPF programs attached to kernel hooks to intercept file open, write, and execution events, streaming new and modified files into the AV scan engine for detection."))
 story.append(bullet("Integrated quarantine and process-termination actions triggered on malware detection, with a configurable watchlist and root/parent-process validation to reduce false positives and redundant re-scans."))
@@ -138,11 +143,6 @@ story += proj_header("MW Guardian — Binary Integrity & Execution Gating", "C/C
 story.append(bullet("Enforced execution gating via <b>kernel permission events</b> to intercept binary execution at kernel level, synchronously validating cryptographic signatures and terminating untrusted binaries prior to execution."))
 story.append(bullet("Architected a multi-key cryptographic signing pipeline supporting key rotation while retaining legacy public keys to preserve signature validity for previously signed binaries."))
 story.append(bullet("Created startup self-verification routines where guardian and verifier components validate their own binary signatures prior to initiating the main event loop, eliminating bootstrap trust gaps."))
-
-story += proj_header("Two-Factor Authentication for SSH", "C/C++, PAM Module, TOTP Cryptography, Qt Framework, macOS", "Jul 2026 – Aug 2026")
-story.append(bullet("Extended the PAM authentication stack with a custom TOTP verification module, layering a second authentication factor onto SSH login while preserving compatibility with existing PAM configuration and login flows."))
-story.append(bullet("Built and integrated a Qt-based 2FA enrollment and management widget directly into the production macOS security console GUI, allowing administrators to enable, configure, and audit 2FA policy per endpoint."))
-story.append(bullet("Implemented secret provisioning and QR-code based device enrollment, coordinating configuration state between the PAM module and GUI layer without requiring a service restart."))
 
 story += proj_header("Printer Control & Data Loss Prevention (DLP)", "macOS, C/C++, ESF, Print Service Libraries, Xcode", "Oct 2025 – Jan 2026")
 story.append(bullet("Developed a macOS DLP driver utilizing ESF and print spool monitoring to inspect print files for sensitive information, cancelling unauthorized print jobs prior to printing."))
